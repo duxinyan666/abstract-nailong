@@ -7,7 +7,7 @@
 
 ## 下载 / 直接使用
 
-到 [Releases](https://github.com/duxinyan666/abstract-nailong/releases) 下载 `抽象奶龙桌宠.exe`，双击即用。
+到 [Releases](https://github.com/duxinyan666/abstract-nailong/releases) 下载 `abstract-nailong-pet.exe`（约 46 MB，Windows x64），双击即用，无需装 Python。
 
 - 单文件 exe，首次启动有 3–5 秒解压时间
 - 若弹 SmartScreen，点「更多信息 → 仍要运行」
